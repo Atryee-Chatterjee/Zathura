@@ -1,4 +1,4 @@
-# 🏨 Zathura - A full-stack accommodation booking platform
+# 🏨 Zathura - A full-stack accommodation booking platform 
 
 A full-stack, production-ready accommodation booking platform built with Node.js, Express.js, and MongoDB. Zathura features modern web development practices and comprehensive functionality for property listings, user authentication, and booking management.
 
@@ -7,9 +7,13 @@ A full-stack, production-ready accommodation booking platform built with Node.js
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-blue)
 ![EJS](https://img.shields.io/badge/EJS-v3.1.10-yellow)
 
-**Live Demo:** [https://zathura.onrender.com](https://zathura.onrender.com)
+**Live Demo:** [https://zathura.onrender.com](https://zathura.onrender.com) 
+<div align="left">
 
----
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Atryee-Chatterjee.Zathura" alt="Repo Views"/>
+
+</div>
+
 
 ## ✨ Features
 
