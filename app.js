@@ -104,6 +104,9 @@ app.get("/demouser", async (req, res) => {
 });
 
 // ROUTES
+app.get("/", (req, res) => {
+  res.redirect("/listings");
+});
 app.use("/listings", listingRouter);
 app.use("/listings/:id/reviews", reviewRouter);
 app.use("/", userRouter);
