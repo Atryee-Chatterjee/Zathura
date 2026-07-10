@@ -22,6 +22,7 @@ const userRouter = require("./routes/user.js");
 const wishlistRouter = require("./routes/wishlist.js");
 const profileRouter = require("./routes/profile.js");
 const bookingRouter = require("./routes/booking.js");
+const listingController = require("./controllers/listings.js");
 
 
 const dbUrl = process.env.ATLASDB_URL;
