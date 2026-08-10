@@ -28,15 +28,7 @@ A full-stack, production-ready accommodation booking platform built with Node.js
 - **Create Listings** - Upload property details with high-resolution images via Cloudinary
 - **Edit Listings** - Modify existing property information and details
 - **Delete Listings** - Remove properties with owner verification
-- **Property Categories** - 11 diverse categories:
-  
-  | | | |
-  |---|---|---|
-  | 🔥 Trending | 🛏️ Rooms | 🏙️ Iconic Cities |
-  | ⛰️ Mountains | 🏰 Castles | 🏊 Amazing Pools |
-  | ⛺ Camping | 🐄 Farms | ❄️ Arctic |
-  | 🛖 Domes | 🚤 Boats | |
-
+- **Property Categories** - 11 diverse categories
 - **Rich Property Details** - Title, description, location, price, images, and geographic coordinates
 
 ### 🔍 Search & Filtering
